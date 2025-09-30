@@ -45,3 +45,10 @@
 }
 
 /* Add your custom styles below */
+.student-card {
+  border: 1px solid black;
+  background: white;
+  color: black;
+  padding: 14px;
+  margin: 12px;
+}
